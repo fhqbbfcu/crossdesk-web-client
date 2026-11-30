@@ -30,13 +30,13 @@ For self-hosting, both clients must use the same signaling service. Forking or d
 
 ### Phone and tablet browsers
 
-**Tap the video with one finger to left-click or two fingers to right-click; slide to move the pointer.** The virtual mouse appears in the lower-right corner when the first remote frame arrives. Drag its top grip to move it independently. You can keep using it while the floating menu is open.
+The virtual mouse appears near the lower right when the first remote frame arrives. **The arrow tip above the panel’s upper-left corner marks the click position.** Drag the top grip to move the pointer and panel together. The grip also works while the floating menu is open.
 
 | Action | How to use it |
 | --- | --- |
-| Absolute positioning | Click the mouse-mode button until it shows “绝对鼠标”; touch position maps to the remote pointer position |
+| Absolute positioning | Switch to “绝对鼠标” and slide on the video to position the pointer under your finger. When the virtual mouse is hidden, tap to click the touched position. |
 | Relative movement | The default is “相对鼠标”; slide on the video to move the pointer by relative displacement |
-| Left / right click | Tap the video with one finger for left-click or two fingers for right-click; you can also tap the left or right side of the virtual mouse |
+| Left / right click | With the virtual mouse visible, tap the video with one finger to left-click at the arrow tip or two fingers to right-click there. The panel’s left and right buttons also click at the tip. |
 | Drag | Press and slide from the left mouse button; release to finish dragging |
 | Scroll | Slide the center wheel up or down, continuing beyond the button if needed. Lift to stop. |
 | Type keys | Tap “键盘” in the menu; drag the keyboard header to move it, or tap × to close it |
@@ -57,7 +57,7 @@ Successful selections are stored in this browser by signaling server, device ID 
 
 ### Video settings and network status
 
-- **画面设置 (Video settings):** choose a low / medium / high quality level, a 30 / 60 FPS limit, and “帧率优先” (frame rate), “画质优先” (detail), or “平衡” (balance). Availability depends on the host's reported capabilities. Unsupported controls are disabled; wait for acknowledgment before judging the result, and retry if the menu reports failure.
+- In **画面设置 (Video settings)**, choose low, medium, or high quality, set a frame rate limit, and select “帧率优先” (frame rate), “画质优先” (detail), or “平衡” (balance). The Web client requests 30 FPS by default. Hosts with video settings offer 30 and 60 FPS. Hosts with high frame rate support also offer 120 and 144 FPS. Wait for the host to acknowledge the change, and retry if the menu reports failure.
 - **网络状态 (Network status):** view resolution, frame rate, received video bitrate, packet loss, RTT, video buffering, decode time, and the direct / relay route. Relayed routes also show their transport. Values depend on the browser statistics and available media; an unavailable metric is not necessarily zero.
 - **显示器 (Displays):** lists tracks supplied by the host; the page cannot expose a display the host is not sending.
 
